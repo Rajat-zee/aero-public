@@ -17,7 +17,7 @@
 {{ $skybox_height := .Get "skybox-height" | default "" }}
 {{ $exposure := .Get "exposure" | default "1" }}
 
-<script type="module" src="/js/model-viewer.min.js"></script>
+<script type="module" src="{{ "js/model-viewer.min.js" | relURL }}"></script>
 
 <noscript>
   {{ if $poster }}

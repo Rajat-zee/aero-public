@@ -6,7 +6,7 @@
       <div class="site-footer__brand">
         {{ with .Site.Params.logo_on_black }}
           <a href="{{ "/" | absLangURL }}" aria-label="{{ $.Site.Title | safeHTMLAttr }}">
-            <img loading="lazy" src="{{ . | absURL }}" alt="{{ $.Site.Title | safeHTMLAttr }}" width="160" height="42">
+            <img loading="lazy" src="{{ strings.TrimPrefix "/" . | relURL }}" alt="{{ $.Site.Title | safeHTMLAttr }}" width="160" height="42">
           </a>
         {{ end }}
 
@@ -29,7 +29,7 @@
               {{ if $value }}
                 <li>
                   <a href="{{ $value }}" aria-label="{{ humanize $key }}" target="_blank" rel="noopener">
-                    <img loading="lazy" width="18" height="18" src="{{ printf "/img/social-icons/%s.svg" $key }}" alt="">
+                    <img loading="lazy" width="18" height="18" src="{{ printf "img/social-icons/%s.svg" $key | relURL }}" alt="">
                   </a>
                 </li>
               {{ end }}

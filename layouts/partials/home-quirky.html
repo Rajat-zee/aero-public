@@ -130,12 +130,12 @@
   <div class="partner-marquee__track">
     {{ range .Site.Data.sponsors.current }}
       <a class="partner-marquee__item" href="{{ .url }}" target="_blank" rel="noopener" aria-label="{{ .name }}">
-        <img src="{{ .logo }}" alt="{{ .name }}" loading="lazy">
+        <img src="{{ strings.TrimPrefix "/" .logo | relURL }}" alt="{{ .name }}" loading="lazy">
       </a>
     {{ end }}
     {{ range .Site.Data.sponsors.current }}
       <a class="partner-marquee__item" href="{{ .url }}" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
-        <img src="{{ .logo }}" alt="" loading="lazy">
+        <img src="{{ strings.TrimPrefix "/" .logo | relURL }}" alt="" loading="lazy">
       </a>
     {{ end }}
   </div>
@@ -165,7 +165,7 @@
           data-reveal
           data-reveal-delay="{{ mul (mod $i 4) 50 }}"
         >
-          <img src="{{ $item.logo }}" alt="{{ $item.name }} logo" loading="lazy">
+          <img src="{{ strings.TrimPrefix "/" $item.logo | relURL }}" alt="{{ $item.name }} logo" loading="lazy">
         </a>
       {{ end }}
     </div>

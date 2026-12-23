@@ -1,6 +1,6 @@
-<link rel="manifest" href="/manifest.json" />
-<link rel="stylesheet" href="/css/baguetteBox.min.css" />
-<script defer src="/js/baguetteBox.min.js"></script>
+<link rel="manifest" href="{{ "manifest.json" | relURL }}" />
+<link rel="stylesheet" href="{{ "css/baguetteBox.min.css" | relURL }}" />
+<script defer src="{{ "js/baguetteBox.min.js" | relURL }}"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function() {
     if (typeof baguetteBox !== "undefined" && document.querySelector(".gallery, .galimg")) {
