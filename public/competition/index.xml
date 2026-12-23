@@ -1,1 +1,19 @@
-<rss version="2.0"><channel><title>Competitions on uOttawa Aeronautics Team</title><link>https://rajat-zee.github.io/aero-public/competition/</link><description>Recent content in uOttawa Aeronautics Team</description></channel></rss>
+<rss version="2.0">
+    <channel>
+        <title>Competitions on uOttawa Aeronautics Team</title>
+        <link>http://localhost:1313/competition/</link>
+        <description>Recent content in uOttawa Aeronautics Team</description>
+
+         
+            
+                
+            
+                
+            
+                
+            
+                
+            
+        
+    </channel>
+</rss>

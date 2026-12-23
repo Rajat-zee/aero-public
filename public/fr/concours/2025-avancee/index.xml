@@ -1,1 +1,11 @@
-<rss version="2.0"><channel><title>Longshot — Classe Avancée on Équipe aérospatiale de l'Université d'Ottawa</title><link>https://rajat-zee.github.io/aero-public/fr/concours/2025-avancee/</link><description>Recent content in Équipe aérospatiale de l'Université d'Ottawa</description></channel></rss>
+<rss version="2.0">
+    <channel>
+        <title>Longshot — Classe Avancée on Équipe aérospatiale de l&#39;Université d&#39;Ottawa</title>
+        <link>http://localhost:1313/fr/concours/2025-avancee/</link>
+        <description>Recent content in Équipe aérospatiale de l&#39;Université d&#39;Ottawa</description>
+
+         
+            
+        
+    </channel>
+</rss>
